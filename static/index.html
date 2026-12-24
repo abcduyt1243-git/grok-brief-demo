@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>资料简报 · 从资料到行动</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<div class="shell">
+<header><a class="brand" href="/" aria-label="资料简报首页"><span class="logo">简</span>资料简报<span class="tag">BUILDERS DEMO</span></a><span class="privacy"><span class="dot"></span> 本地运行 · 无遥测</span></header>
+<main>
+<section class="intro"><p class="eyebrow">READ LESS. MOVE FORWARD.</p><h1>把一段资料，<br>变成清晰的下一步。</h1><p class="lead">粘贴会议记录、项目进展或研究笔记，整理成摘要、要点和待办。</p></section>
+<div class="workspace">
+<section class="panel input-panel" aria-labelledby="input-title">
+<div class="panel-head"><h2 id="input-title"><span class="step">01</span>放入资料</h2><div class="tools"><button id="example" type="button" class="text-btn">填入示例</button><button id="clear" type="button" class="text-btn muted">清空</button></div></div>
+<label class="sr-only" for="source">待整理的资料</label><textarea id="source" placeholder="在这里粘贴原始资料……&#10;&#10;例如会议讨论、产品反馈，或一段项目进展。" spellcheck="false" aria-describedby="count input-note"></textarea>
+<div class="input-meta"><span id="input-note">仅在本次页面中使用</span><span id="count">0 / 8,000</span></div>
+<fieldset id="modes"><legend>生成方式</legend><label class="mode"><input type="radio" name="mode" value="mock" checked><span><strong>离线模拟</strong><small>确定性规则提取 · 无需联网</small></span><span class="pill">默认</span></label><label class="mode"><input type="radio" name="mode" value="grok"><span><strong>Grok</strong><small>可选真实 API · 需服务端配置</small></span></label></fieldset>
+<p id="mode-note" class="mode-note">离线模拟按原文顺序截取句子和关键词匹配待办，不使用 AI。</p>
+<button id="generate" class="primary" type="button">生成简报 <span aria-hidden="true">↗</span></button><p id="status" role="status" aria-live="polite">准备就绪，试试填入示例。</p><p id="error" role="alert" hidden></p>
+</section>
+<section class="panel result-panel" aria-labelledby="result-title" aria-busy="false">
+<div class="panel-head"><h2 id="result-title"><span class="step">02</span>阅读简报</h2><button id="copy" class="copy-btn" type="button" disabled>复制结果</button></div>
+<div id="empty" class="empty"><div class="paper-icon" aria-hidden="true">≡</div><h3>给零散信息一个清晰的结构</h3><p>生成后，摘要、要点和待办会出现在这里。</p><div class="preview-tags"><span>一段摘要</span><span>核心要点</span><span>明确待办</span></div></div>
+<div id="result" hidden><div id="result-mode" class="result-mode"></div><article><h3>摘要 <span>OVERVIEW</span></h3><p id="summary"></p></article><article><h3>要点 <span>KEY POINTS</span></h3><ul id="points"></ul></article><article><h3>待办 <span>NEXT STEPS</span></h3><ul id="todos" class="tasks"></ul></article></div>
+</section></div>
+<div class="footnote"><span>一份资料，三种视角。</span><span>模拟结果可复现 · 生成内容请核对原文</span></div>
+</main><footer><span>资料简报 / Grok for Builders 申请展示</span><span>独立演示项目 · 非官方产品</span></footer>
+</div></body></html>
